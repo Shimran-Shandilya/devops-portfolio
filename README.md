@@ -47,7 +47,7 @@ I am a passionate **DevOps and Cloud Engineer from India** with over **5 years o
   <img src="https://img.shields.io/badge/AI%20for%20DevOps-7B61FF?style=flat-square" alt="AI for DevOps" />
 </p>
 
-- 👨‍💻 Projects: [github.com/jaiswaladi246](https://github.com/shimran-shandilya)
+- 👨‍💻 Projects: [github.com/shimran-shandilya](https://github.com/shimran-shandilya)
 -- 📧 Email: [shandilyashimran@gmail.com](mailto:shandilyashimran@gmail.com)
 
 ---
