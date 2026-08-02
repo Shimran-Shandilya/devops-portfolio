@@ -79,7 +79,14 @@ I am a passionate **DevOps and Cloud Engineer from India** with over **5 years o
   <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" alt="Trivy" />
 </p>
 
----
+
+###### Certifications
+
+<p align="left">
+---AWS Solution Architect Amazon
+---AZ 900 Azure Microsoft
+
+</p>
 
 
 
