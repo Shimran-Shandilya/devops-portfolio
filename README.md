@@ -1,4 +1,4 @@
-# Shimran's Devops Portfolio
+## Shimran's Devops Portfolio
 
 ## Skills
 - AWS
@@ -17,5 +17,5 @@
 
 
 ## Contact
-LinkedIn:
+LinkedIn:https://www.linkedin.com/in/shimran-ab0b55165
 Email:shandilyashimran@gmail.com
