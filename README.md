@@ -22,7 +22,7 @@
 ## 👨‍💻 About Me
 
 <p>
-  <img src="https://img.shields.io/badge/Name-Shinmran-1f6feb?style=for-the-badge" alt="Name: Shimran" />
+  <img src="https://img.shields.io/badge/Name-Shimran-1f6feb?style=for-the-badge" alt="Name: Shimran" />
   <img src="https://img.shields.io/badge/Experience-5%2B%20Years-2ea44f?style=for-the-badge" alt="Experience: 5+ Years" />
   <img src="https://img.shields.io/badge/Location-India-ff9933?style=for-the-badge" alt="Location: India" />
 </p>
