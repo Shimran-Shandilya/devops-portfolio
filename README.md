@@ -83,9 +83,10 @@ I am a passionate **DevOps and Cloud Engineer from India** with over **5 years o
 ###### Certifications
 
 <p align="left">
-   <img src="https://img.shields.io/badge/AWS Solution Architect Amazon-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="AWS Solution Architect Amazon" />
+  
+   <img src="https://img.shields.io/badge/AWS Solution Architect Amazon-EF7B4D?style=for-the-badge&logo=amazon&logoColor=white" alt="AWS Solution Architect Amazon" />
 
----AZ 900 Azure Microsoft
+<img src="https://img.shields.io/badge/AWS Solution Architect Amazon-EF7B4D?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Azure 900 Fundamental" />
 
 </p>
 
