@@ -84,9 +84,9 @@ I am a passionate **DevOps and Cloud Engineer from India** with over **5 years o
 
 <p align="left">
   
-   <img src="https://img.shields.io/badge/AWS_Solution_Architect-FF990078D4?style=for-the-badge&logo=amazon&logoColor=white" alt="AWS Solution Architect Amazon" />
+   <img src="https://img.shields.io/badge/Amazon_AWS_Solution_Architect-FF990078D4?style=for-the-badge&logo=amazon&logoColor=white" alt="AWS Solution Architect Amazon" />
 
-<img src="https://img.shields.io/badge/Microsoft_Azure_AZ--900-00 Fundamental-1904DA?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Azure 900 Fundamental" />
+<img src="https://img.shields.io/badge/Microsoft_Azure_AZ_900_Fundamental-1904DA?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Azure 900 Fundamental" />
 
 </p>
 
